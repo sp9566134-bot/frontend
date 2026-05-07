@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <h2>Todo List</h2>
+   
+   <input type="text" id="taskinpit" placeholder="enter task">
+   <button onclick="addbttan">Add</button>
+
+   <ul id="tasklist"></ul>
+
+   <script>
+    let addbttan = document.getElementById("addbttan");
+    let tasklist = document.getElementById("tasklist");
+    let taskinput = document.getElementById("typeElement")
+
+    addbttan.addEventListener('click',function(){
+        let tasktext = taskinput.value;
+        if(tasktext ===""){
+            alert("enter a task first");
+            return;
+        }
+        let li = document.createElement("li");                  
+        let checkbox = document.createElement("input")
+             checkbox.type ="checkbox";
+
+       checkbox.addEventListener("change",function()
+       { 
+        if(this.checked){
+            li.style.textdecoration = "line- throught";
+               }else{
+                li .style.textDecorationLine = "none";
+               }
+        });
+        let text = document.createTextNode(""+typeElement);
+        let Deletebtan = document.createElement("button");
+                    Deletebtan.innerText = "Delete";
+
+                    Deletebtan.addEventListener("click",function(){
+                        tasklist.removeChild(li);
+                    });
+
+                    li.appendChild(checkbox);
+                    li.appendChild(text);
+                    li.appendChild(deletebtn);
+
+                    tasklist.appendChild(li);
+
+                    taskinput.value ="";
+
+    });
+   </script>
+</body>
+</html>

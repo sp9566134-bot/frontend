@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <input id="cel" type="number" placeholder="celsius">
+<button onclick="celcius()">celcius</button><br>
+
+<input id="fah" type="number" placeholder="fahrenheit">
+<button onclick="fahrenheit()">fahrenheit</button>
+
+<script>
+    //canvert to fahrenheit
+function celcius() {
+    let cel = document.getElementById("cel").value;
+    let fah = (cel * 9/5) + 32;
+    document.getElementById("fah").value = fah;
+}
+
+    //canvert to celcius
+function fahrenheit() {
+    let fah = document.getElementById("fah").value;
+    let cel = (fah - 32) * 5/9;
+    document.getElementById("cel").value = cel;
+}
+</script>
+</body>
+</html>

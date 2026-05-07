@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h>addevent listner</h>
+    <p id="intro"> Loding...</p>
+    <button onclick="load()">click</button>
+    <img id="image" src="./Untitled.jpeg"alt="notfind">
+    
+    <script>
+        document.addEventListener("DOMContentLoaded",function(){
+           document.getElementById("intro").innerHTML="!WELCOME!"
+        });
+         window.addEventListener("load",function(){
+           alert("All images are loaded");
+         })
+            function load(){
+              let x = document.getElementById("image")
+              alert("All image are loaded");
+            }
+    </script>
+</body>
+</html> 

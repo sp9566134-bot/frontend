@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let marks = (prompt("enter marks:"));
+        marks = Number(marks);
+
+        if(marks >= 90 && marks <= 100){
+            console.log("Grade = A+");
+        }else if(marks >= 80 && marks <= 89){
+            console.log("Grade = A");
+        }else if(marks >= 70 && marks <= 79){
+           console.log("Grade = B")
+        }else if(marks >= 60 && marks <= 69){
+            console.log("Grade = C");
+        }else if(marks >= 50 && marks <= 59){
+            console.log("Grade = D")
+        }else if(marks < 50 && marks >= 0){
+                 console.log("Grade = fail");
+        }else{
+            console.log("invalid input number");
+        }
+    </script>
+    
+</body>
+</html>

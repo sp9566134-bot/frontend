@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let num1= Number(prompt("enter a number"));
+        let num2=Number(prompt("enter 2nd number"));
+        let oprater=prompt("enter the oprater(+,-,*,/)");
+        let result;
+
+        if(oprater == '+'){
+            result = num1 +num2;
+             alert(num1+num2);
+        }
+        else if(oprater == '-'){
+            result = num1-num2;
+            alert(num1-num2);
+        }
+        else if(oprater == '*'){
+            result = num1 * num2;
+            alert(num1*num2);
+        }
+        else{
+            if(num2!=0){
+            result = num1/num2;
+            alert(result);
+            }else{
+                result = error;
+                alert(result);
+                
+            }
+
+
+
+        }
+
+        
+    </script>
+</body>
+</html>
